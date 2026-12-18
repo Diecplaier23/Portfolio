@@ -40,13 +40,15 @@
       "featured": true
     },
     {
-      "name": "",
-      "description": "",
-      "technologies": [],
-      "url": "",
-      "repository": "",
+      "name": "Bot de Discord",
+      "description": "Un bot de discord personalizado con algunos comandos utiles para jugar al rol más comodamente en discord",
+      "technologies": [
+        "Python"
+      ],
+      "url": "https://github.com/Diecplaier23/Bot-de-Discord",
+      "repository": "https://github.com/Diecplaier23/Bot-de-Discord",
       "image": "",
-      "featured": false
+      "featured": true
     }
   ],
   "socials": {
